@@ -1,0 +1,363 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|c:\\users\\2436731\\downloads\\crudincoremvc\\crudincoremvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|c:\\users\\2436731\\downloads\\crudincoremvc\\crudincoremvc\\migrations\\20250917145227_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|solutionrelative:migrations\\20250917145227_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|c:\\users\\2436731\\downloads\\crudincoremvc\\crudincoremvc\\repository\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|solutionrelative:repository\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|c:\\users\\2436731\\downloads\\crudincoremvc\\crudincoremvc\\repository\\departmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|solutionrelative:repository\\departmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|c:\\users\\2436731\\downloads\\crudincoremvc\\crudincoremvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|c:\\users\\2436731\\downloads\\crudincoremvc\\crudincoremvc\\controllers\\departments1controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|solutionrelative:controllers\\departments1controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|c:\\users\\2436731\\downloads\\crudincoremvc\\crudincoremvc\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|solutionrelative:controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|c:\\users\\2436731\\downloads\\crudincoremvc\\crudincoremvc\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|solutionrelative:models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|c:\\users\\2436731\\downloads\\crudincoremvc\\crudincoremvc\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|solutionrelative:models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|c:\\users\\2436731\\downloads\\crudincoremvc\\crudincoremvc\\repository\\idepartmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|solutionrelative:repository\\idepartmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|c:\\users\\2436731\\downloads\\crudincoremvc\\crudincoremvc\\controllers\\employees1controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|solutionrelative:controllers\\employees1controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|c:\\users\\2436731\\downloads\\crudincoremvc\\crudincoremvc\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|solutionrelative:controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|c:\\users\\2436731\\downloads\\crudincoremvc\\crudincoremvc\\models\\efcoredbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|solutionrelative:models\\efcoredbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|c:\\users\\2436731\\downloads\\crudincoremvc\\crudincoremvc\\views\\employees1\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|solutionrelative:views\\employees1\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|c:\\users\\2436731\\downloads\\crudincoremvc\\crudincoremvc\\repository\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|solutionrelative:repository\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|c:\\users\\2436731\\downloads\\crudincoremvc\\crudincoremvc\\crudincoremvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|solutionrelative:crudincoremvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|c:\\users\\2436731\\downloads\\crudincoremvc\\crudincoremvc\\views\\employees1\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|solutionrelative:views\\employees1\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|c:\\users\\2436731\\downloads\\crudincoremvc\\crudincoremvc\\views\\employees1\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|solutionrelative:views\\employees1\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|c:\\users\\2436731\\downloads\\crudincoremvc\\crudincoremvc\\views\\employees1\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|solutionrelative:views\\employees1\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|c:\\users\\2436731\\downloads\\crudincoremvc\\crudincoremvc\\views\\employees1\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|solutionrelative:views\\employees1\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|c:\\users\\2436731\\downloads\\crudincoremvc\\crudincoremvc\\migrations\\20250916064023_efcoredbmig1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C8D1F79-3266-4C23-AA7E-1179A4051885}|CRUDinCoreMVC.csproj|solutionrelative:migrations\\20250916064023_efcoredbmig1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20250917145227_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Migrations\\20250917145227_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250917145227_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Migrations\\20250917145227_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20250917145227_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T14:52:29.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACkAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:33:49.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Departments1Controller.cs",
+              "DocumentMoniker": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Controllers\\Departments1Controller.cs",
+              "RelativeDocumentMoniker": "Controllers\\Departments1Controller.cs",
+              "ToolTip": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Controllers\\Departments1Controller.cs",
+              "RelativeToolTip": "Controllers\\Departments1Controller.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA8AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:59:19.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DepartmentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Repository\\DepartmentRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\DepartmentRepository.cs",
+              "ToolTip": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Repository\\DepartmentRepository.cs",
+              "RelativeToolTip": "Repository\\DepartmentRepository.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T12:34:43.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Repository\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\EmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Repository\\EmployeeRepository.cs",
+              "RelativeToolTip": "Repository\\EmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T12:21:49.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DepartmentsController.cs",
+              "DocumentMoniker": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Controllers\\DepartmentsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DepartmentsController.cs",
+              "ToolTip": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Controllers\\DepartmentsController.cs",
+              "RelativeToolTip": "Controllers\\DepartmentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:58:38.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Models\\Employee.cs",
+              "RelativeToolTip": "Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:26:04.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "Models\\Department.cs",
+              "ToolTip": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Models\\Department.cs",
+              "RelativeToolTip": "Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:24:08.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IDepartmentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Repository\\IDepartmentRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\IDepartmentRepository.cs",
+              "ToolTip": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Repository\\IDepartmentRepository.cs",
+              "RelativeToolTip": "Repository\\IDepartmentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T12:32:51.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmployeesController.cs",
+              "ToolTip": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:47:24.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Employees1Controller.cs",
+              "DocumentMoniker": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Controllers\\Employees1Controller.cs",
+              "RelativeDocumentMoniker": "Controllers\\Employees1Controller.cs",
+              "ToolTip": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Controllers\\Employees1Controller.cs",
+              "RelativeToolTip": "Controllers\\Employees1Controller.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAwwBMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:50:24.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-16T06:30:26.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Views\\Employees1\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Employees1\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Views\\Employees1\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Employees1\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-16T07:28:25.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EFCoreDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Models\\EFCoreDBContext.cs",
+              "RelativeDocumentMoniker": "Models\\EFCoreDBContext.cs",
+              "ToolTip": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Models\\EFCoreDBContext.cs",
+              "RelativeToolTip": "Models\\EFCoreDBContext.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:29:24.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Repository\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\IEmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Repository\\IEmployeeRepository.cs",
+              "RelativeToolTip": "Repository\\IEmployeeRepository.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T11:47:24.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CRUDinCoreMVC.csproj",
+              "DocumentMoniker": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\CRUDinCoreMVC.csproj",
+              "RelativeDocumentMoniker": "CRUDinCoreMVC.csproj",
+              "ToolTip": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\CRUDinCoreMVC.csproj",
+              "RelativeToolTip": "CRUDinCoreMVC.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-16T11:46:10.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Views\\Employees1\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Employees1\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Views\\Employees1\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Employees1\\Edit.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-16T07:19:52.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Views\\Employees1\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Employees1\\Details.cshtml",
+              "ToolTip": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Views\\Employees1\\Details.cshtml",
+              "RelativeToolTip": "Views\\Employees1\\Details.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAB8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-16T07:16:56.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Views\\Employees1\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Employees1\\Index.cshtml",
+              "ToolTip": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Views\\Employees1\\Index.cshtml",
+              "RelativeToolTip": "Views\\Employees1\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-16T07:06:08.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Views\\Employees1\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Employees1\\Create.cshtml",
+              "ToolTip": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Views\\Employees1\\Create.cshtml",
+              "RelativeToolTip": "Views\\Employees1\\Create.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAB4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-16T07:20:59.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20250916064023_EFCoreDBMig1.cs",
+              "DocumentMoniker": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Migrations\\20250916064023_EFCoreDBMig1.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250916064023_EFCoreDBMig1.cs",
+              "ToolTip": "C:\\Users\\2436731\\Downloads\\CRUDinCoreMVC\\CRUDinCoreMVC\\Migrations\\20250916064023_EFCoreDBMig1.cs",
+              "RelativeToolTip": "Migrations\\20250916064023_EFCoreDBMig1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:40:24.727Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
